@@ -1,0 +1,6 @@
+{
+  "name": "StockChamp - No-Code Algo Mentorship",
+  "description": "StockChamp No-Code Algo Trading Mentorship by Expert Mentor Mandeep Singh",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
