@@ -11,7 +11,7 @@ export default function Hero({ onOpenRegistration }: HeroProps) {
   // Set date to 21 June 2026
   const getTomorrowDetails = () => {
     return {
-      date: '21 June, 2026',
+      date: '28 June, 2026',
       day: 'Sunday',
       time: '2:00 PM IST'
     };
